@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elluru Rakshitha | Portfolio</title>
+<meta name="description" content="Portfolio of Elluru Rakshitha, B.Tech CSE (AI &amp; ML) student.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d4aff'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --nav:#0d1530;--bg1:#14213d;--bg2:#2b2e6e;--card:#1c2a47;--chip:#27305f;
+  --text:#f1f4ff;--muted:#a9b4d3;--accent:#7c83f0;--accent2:#22d3ee;--line:rgba(255,255,255,.08);
+  --grad:linear-gradient(90deg,#6366f1,#22d3ee);--shadow:0 10px 30px rgba(0,0,0,.35)
+}
+[data-theme=light]{
+  --nav:#ffffff;--bg1:#eef1fb;--bg2:#e0e4fb;--card:#ffffff;--chip:#e8eaff;
+  --text:#1b2140;--muted:#59618a;--accent:#5558e6;--accent2:#0891b2;--line:rgba(0,0,0,.08);--shadow:0 10px 30px rgba(60,70,140,.15)
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Lato',system-ui,sans-serif;background:var(--bg1);color:var(--text);line-height:1.65}
+h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:20;background:var(--nav);border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:1.9rem;font-weight:700}.logo span{color:var(--accent)}
+nav{display:flex;align-items:center;gap:30px}
+nav a.l{font-size:1.02rem;padding:4px 0;border-bottom:2px solid transparent;transition:.2s}
+nav a.l:hover,nav a.l.on{border-color:var(--accent)}
+#theme{background:none;border:0;color:var(--text);font-size:1.3rem;cursor:pointer}
+.menu{display:none;background:none;border:0;color:var(--text);font-size:1.4rem;cursor:pointer}
+section{padding:90px 24px}
+section:nth-of-type(odd){background:var(--bg1)}section:nth-of-type(even){background:var(--bg2)}
+.wrap{max-width:1100px;margin:auto}
+h2.t{text-align:center;font-size:2.7rem;line-height:1.2}
+h2.t em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2.t::after{content:"";display:block;width:100px;height:4px;border-radius:4px;background:var(--grad);margin:14px auto 56px}
+/* hero */
+#home{min-height:calc(100vh - 70px);display:flex;align-items:center}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
+.hi{color:var(--accent2);font-weight:700;letter-spacing:.5px}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin:6px 0 10px}
+.hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:1.2rem;color:var(--muted);margin-bottom:26px;max-width:520px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:13px 28px;border-radius:50px;font-weight:700;border:2px solid var(--accent);transition:.2s;display:inline-block}
+.btn.fill{background:var(--grad);border-color:transparent;color:#fff}.btn:hover{transform:translateY(-3px)}
+.soc{display:flex;gap:14px;margin-top:28px}
+.soc a{width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:1.15rem;transition:.2s}
+.soc a:hover{background:var(--accent);color:#fff}
+.ph{justify-self:center}
+.ph img{width:min(360px,76vw);aspect-ratio:1;object-fit:cover;border-radius:50%;padding:6px;background:var(--grad);box-shadow:var(--shadow)}
+/* about */
+.about{max-width:920px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:40px;box-shadow:var(--shadow)}
+.about q{display:block;font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;color:var(--accent);quotes:none;margin-bottom:20px}
+.about p{color:var(--muted);font-size:1.05rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:26px}.facts div{background:var(--chip);border-radius:14px;padding:16px;text-align:left}.facts i{color:var(--accent2);font-size:1.3rem;margin-bottom:8px;display:block}.facts b{display:block}.facts span{color:var(--muted);font-size:.9rem}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--line);margin-top:28px;padding-top:24px}
+.meta b{display:block;font-size:.9rem;letter-spacing:.5px;text-transform:uppercase}.meta span{color:var(--muted)}
+/* journey */
+.j{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:26px;max-width:1000px;margin:auto}
+.jc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px;position:relative;overflow:hidden;box-shadow:var(--shadow);transition:.25s}
+.jc::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--grad)}
+.jc:hover{transform:translateY(-6px)}
+.jh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px dashed var(--line);padding-bottom:16px;margin-bottom:22px}
+.yr{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--accent)}
+.bd{font-size:.72rem;font-weight:700;letter-spacing:1px;background:var(--chip);color:var(--accent);padding:5px 12px;border-radius:20px}
+.jc i.ic{font-size:2rem;color:var(--accent);margin-bottom:16px;display:block}
+.jc h3{font-size:1.35rem;line-height:1.3}.jc .sub{color:var(--muted);margin:4px 0 12px}
+.jc p{font-size:.97rem}.pill{display:block;background:var(--chip);color:var(--accent);padding:10px 14px;border-radius:8px;margin-top:18px;font-size:.95rem}
+/* skills */
+.sk{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;margin-bottom:36px}
+.st{width:172px;height:172px;background:var(--card);border:1px solid var(--line);border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-weight:700;text-align:center;box-shadow:var(--shadow);transition:.25s;padding:8px}
+.st i{font-size:2.6rem;color:var(--accent)}.st:hover{transform:translateY(-6px);border-color:var(--accent)}
+.lib{max-width:1000px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;text-align:center}
+.lib h3{color:var(--accent);font-size:1.5rem;margin-bottom:12px}
+/* projects */
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:.25s}
+.pc:hover{transform:translateY(-6px)}
+.ph2{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.pc h3{font-size:1.45rem;line-height:1.25}.pc .ico{font-size:1.7rem;color:var(--muted)}.pc .ico:hover{color:var(--accent)}
+.pc p{color:var(--muted);margin:14px 0 20px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{background:var(--chip);color:var(--accent);padding:6px 14px;border-radius:6px;font-size:.88rem}
+/* certs */
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.cg h3.hd{font-size:1.7rem;margin-bottom:26px;display:flex;gap:12px;align-items:center}.cg h3.hd i{color:var(--accent2)}
+.cert{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-bottom:18px;box-shadow:var(--shadow)}
+.cert .b{width:62px;height:62px;border-radius:14px;background:var(--chip);display:grid;place-items:center;color:var(--accent2);font-size:1.6rem;flex:none}
+.cert h4{font-family:'Playfair Display',serif;font-size:1.2rem}.cert span{color:var(--muted)}
+.ach{border-left:2px solid var(--line);margin-left:8px}
+.ai{position:relative;padding:0 0 26px 28px}
+.ai::before{content:"";position:absolute;left:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--accent2)}
+.ai h4{font-family:'Playfair Display',serif;font-size:1.2rem}.ai p{color:var(--muted)}
+/* contact */
+.cw{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;max-width:1000px;margin:auto}
+a.row{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:14px;transition:.2s}
+a.row:hover{border-color:var(--accent)}a.row i{color:var(--accent);font-size:1.3rem;width:26px;text-align:center}
+a.row small{display:block;color:var(--muted)}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:14px;box-shadow:var(--shadow)}
+input,textarea{width:100%;padding:13px 15px;border-radius:10px;border:1px solid var(--line);background:var(--bg1);color:var(--text);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--accent)}
+form button{cursor:pointer;font:inherit;border:0}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:center;justify-content:center;z-index:60}
+.modal.show{display:flex}.modal div{background:var(--card);padding:36px;border-radius:18px;text-align:center;max-width:340px;border:1px solid var(--line)}
+.modal h3{margin-bottom:8px}.modal p{color:var(--muted);margin-bottom:18px}.modal button{cursor:pointer;border:0;font:inherit}
+footer{background:var(--nav);text-align:center;color:var(--muted);padding:28px;font-size:.92rem}
+#top{position:fixed;right:30px;bottom:30px;width:60px;height:60px;border-radius:50%;border:0;background:var(--grad);color:#fff;font-size:1.4rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s}
+#top.show{opacity:1;pointer-events:auto}
+@media(max-width:820px){
+ .hero{grid-template-columns:1fr}.ph{order:-1}.cg,.cw{grid-template-columns:1fr}.meta{grid-template-columns:1fr}
+ .menu{display:block}nav{position:absolute;top:100%;left:0;right:0;background:var(--nav);flex-direction:column;padding:18px;gap:16px;display:none;border-bottom:1px solid var(--line)}
+ nav.open{display:flex}h2.t{font-size:2.1rem}.about{padding:26px}
+}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a href="#home" class="logo">Rakshitha<span>Elluru</span></a>
+  <button class="menu" id="menu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  <nav id="nav">
+    <a class="l" href="#home">Home</a><a class="l" href="#about">About</a><a class="l" href="#education">Education</a>
+    <a class="l" href="#skills">Skills</a><a class="l" href="#projects">Projects</a><a class="l" href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+  </nav>
+</div></header>
+
+<section id="home"><div class="wrap hero">
+  <div>
+    <p class="hi">Hello, I'm</p>
+    <h1><em>Elluru Rakshitha</em></h1>
+    <p class="tag">AI &amp; ML undergraduate passionate about machine learning, data analysis and predictive models.</p>
+    <div class="btns">
+      <a class="btn fill" href="Elluru_Rakshitha_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </div>
+    <div class="soc">
+      <a href="https://github.com/rakshithaelluru" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/rakshitha-elluru-6b27b5386/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:rakshithaelluru21@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+  <div class="ph"><img src="photo.jpg" alt="Elluru Rakshitha"></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2 class="t">About <em>Me</em></h2>
+  <div class="about">
+    <q>"I am a B.Tech Computer Science student specializing in AI and Machine Learning at Alliance University."</q>
+    <p>I grew up in Narpala, Andhra Pradesh, where I did my schooling and first learned how much I enjoy studying and figuring things out. That curiosity took me to Anantapur for my intermediate and then to Bangalore, where I am now doing my B.Tech in AI &amp; ML at Alliance University.</p>
+    <p>I'm the kind of person who likes to understand how something works before moving on. When I build a model or a project, I want to know why it gives the answer it does and how I can make it better. That is what pulled me towards Artificial Intelligence and Machine Learning in the first place.</p>
+    <p>I enjoy working with people as much as working with code. I like sharing ideas in a team, learning from others, and picking up new tools whenever a project needs them. Presenting my paper at a conference was a big step for me, and it made me want to keep building things that are useful to others.</p>
+    <p>My goal is to grow into a Machine Learning / Data Science Engineer who builds solutions with real-world impact, and I'm always open to learning, collaborating and new opportunities.</p>
+    <div class="facts">
+      <div><i class="fa-solid fa-brain"></i><b>ML Focus</b><span>Regression and classification</span></div>
+      <div><i class="fa-solid fa-chart-column"></i><b>Data Skills</b><span>Preprocessing, EDA, features</span></div>
+      <div><i class="fa-solid fa-file-lines"></i><b>Published</b><span>Conference paper, IJCT 2025</span></div>
+      <div><i class="fa-solid fa-users"></i><b>Team Player</b><span>Collaborative and adaptable</span></div>
+    </div>
+    <div class="meta">
+      <div><b>Education:</b><span>Alliance University, Bangalore</span></div>
+      <div><b>Degree:</b><span>B.Tech (AI &amp; ML)</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2 class="t">My <em>Journey</em></h2>
+  <div class="j">
+    <div class="jc"><div class="jh"><span class="yr">2027</span><span class="bd">PRESENT</span></div>
+      <i class="ic fa-solid fa-graduation-cap"></i><h3>B.Tech Computer Science (AI &amp; ML)</h3><div class="sub">Alliance University</div>
+      <p>Pursuing a degree focused on artificial intelligence, machine learning and data-driven systems.</p><span class="pill">CGPA: 8.5 / 10</span></div>
+    <div class="jc"><div class="jh"><span class="yr">2023</span><span class="bd">COMPLETED</span></div>
+      <i class="ic fa-solid fa-book-open"></i><h3>Intermediate (MPC)</h3><div class="sub">Narayana Junior College, Anantapur</div>
+      <p>Built a strong base in Mathematics, Physics and Chemistry.</p><span class="pill">Marks: 97%</span></div>
+    <div class="jc"><div class="jh"><span class="yr">2021</span><span class="bd">COMPLETED</span></div>
+      <i class="ic fa-solid fa-school"></i><h3>Secondary Education</h3><div class="sub">Saraswathi Vidhya Mandhiram High School</div>
+      <p>Completed SSC (BSEAP) with excellent marks.</p><span class="pill">Marks: 99%</span></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 class="t">Technical <em>Skills</em></h2>
+  <div class="sk">
+    <div class="st"><i class="fa-brands fa-python"></i>Python</div>
+    <div class="st"><i class="fa-solid fa-c"></i>C</div>
+    <div class="st"><i class="fa-brands fa-html5"></i>HTML5</div>
+    <div class="st"><i class="fa-solid fa-brain"></i>Machine Learning</div>
+    <div class="st"><i class="fa-solid fa-chart-line"></i>Data Analysis</div>
+    <div class="st"><i class="fa-solid fa-database"></i>MySQL</div>
+    <div class="st"><i class="fa-solid fa-leaf"></i>MongoDB</div>
+  </div>
+  <div class="lib"><h3><i class="fa-solid fa-layer-group"></i> Libraries &amp; Tools</h3>NumPy, Pandas, Matplotlib, Scikit-learn, VS Code, Google Colab, GitHub</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2 class="t">My <em>Projects</em></h2>
+  <div class="pg">
+    <div class="pc"><div class="ph2"><h3>CareLoop Hospital Website</h3><a class="ico" href="https://github.com/rakshithaelluru/Hospital-management" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></div>
+      <p>Responsive hospital management website with doctor, department, appointment and FAQ pages.</p>
+      <div class="chips"><span>React</span><span>Vite</span><span>JavaScript</span></div></div>
+    <div class="pc"><div class="ph2"><h3>Smart Wi-Fi Shoe</h3></div>
+      <p>ESP32-based smart shoe that detects obstacles, fire and water hazards for visually impaired users and alerts caregivers through a mobile app.</p>
+      <div class="chips"><span>ESP32</span><span>IoT</span><span>Mobile App</span></div></div>
+    <div class="pc"><div class="ph2"><h3>AQI Prediction</h3></div>
+      <p>Machine learning model that predicts the Air Quality Index from historical pollution data using a Random Forest Regressor.</p>
+      <div class="chips"><span>Python</span><span>Scikit-learn</span><span>Random Forest</span></div></div>
+    <div class="pc"><div class="ph2"><h3>Student Dropout Prediction</h3></div>
+      <p>Random Forest classifier that predicts dropout risk and academic performance to help identify at-risk students early.</p>
+      <div class="chips"><span>Python</span><span>Machine Learning</span><span>Classification</span></div></div>
+  </div>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+  <h2 class="t">Certifications &amp; <em>Achievements</em></h2>
+  <div class="cg">
+    <div>
+      <h3 class="hd"><i class="fa-solid fa-certificate"></i>Certifications</h3>
+      <div class="cert"><div class="b"><i class="fa-solid fa-award"></i></div><div><h4>Introduction to Machine Learning</h4><span>NPTEL · 2025</span></div></div>
+      <div class="cert"><div class="b"><i class="fa-solid fa-award"></i></div><div><h4>Introduction to Database Management Systems</h4><span>NPTEL</span></div></div>
+    </div>
+    <div>
+      <h3 class="hd"><i class="fa-solid fa-trophy"></i>Key Achievements</h3>
+      <div class="ach">
+        <div class="ai"><h4>IJCT 2025 Conference Paper</h4><p>Presented a paper on a smart shoe for the blind.</p></div>
+        <div class="ai"><h4>CGI CSR Week</h4><p>5-day Future Ready Talent Program on career readiness and AI.</p></div>
+        <div class="ai"><h4>Ethical Hacking Workshop</h4><p>Introduction to cybersecurity and penetration testing.</p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 class="t">Get In <em>Touch</em></h2>
+  <div class="cw">
+    <div>
+      <a class="row" href="mailto:rakshithaelluru21@gmail.com"><i class="fa-solid fa-envelope"></i><div><small>Email</small>rakshithaelluru21@gmail.com</div></a>
+      <a class="row" href="tel:+919347660514"><i class="fa-solid fa-phone"></i><div><small>Phone</small>+91 93476 60514</div></a>
+      <a class="row" href="https://www.linkedin.com/in/rakshitha-elluru-6b27b5386/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><div><small>LinkedIn</small>rakshitha-elluru</div></a>
+      <a class="row" href="https://github.com/rakshithaelluru" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><div><small>GitHub</small>rakshithaelluru</div></a>
+    </div>
+    <form id="cf">
+      <input id="n" placeholder="Your name" required>
+      <input id="e" type="email" placeholder="Your email" required>
+      <textarea id="m" rows="5" placeholder="Your message" required></textarea>
+      <button class="btn fill" type="submit">Send Message</button>
+    </form>
+  </div>
+</div></section>
+
+<footer>© 2026 Elluru Rakshitha · Built with passion</footer>
+<button id="top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<div class="modal" id="modal"><div><h3>Thank You!</h3><p>Your email app will open so you can send the message.</p><button class="btn fill" id="ok">OK</button></div></div>
+
+<script>
+var root=document.documentElement,tb=document.querySelector('#theme i');
+try{var s=localStorage.getItem('theme');if(s)root.dataset.theme=s}catch(x){}
+function sync(){tb.className='fa-solid '+(root.dataset.theme==='dark'?'fa-sun':'fa-moon')}sync();
+document.getElementById('theme').onclick=function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(x){}sync()};
+var nav=document.getElementById('nav');document.getElementById('menu').onclick=function(){nav.classList.toggle('open')};
+nav.addEventListener('click',function(ev){if(ev.target.tagName==='A')nav.classList.remove('open')});
+var links=[].slice.call(document.querySelectorAll('nav a.l'));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+var topb=document.getElementById('top');
+function spy(){var y=window.scrollY+120,cur=0;secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+ if(window.innerHeight+window.scrollY>=document.body.offsetHeight-4)cur=secs.length-1;
+ links.forEach(function(a,i){a.classList.toggle('on',i===cur)});topb.classList.toggle('show',window.scrollY>500)}
+window.addEventListener('scroll',spy);spy();
+topb.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+document.getElementById('cf').onsubmit=function(ev){ev.preventDefault();
+ var b='Name: '+n.value+'\nEmail: '+e.value+'\n\n'+m.value;
+ document.getElementById('modal').classList.add('show');
+ window.location.href='mailto:rakshithaelluru21@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n.value)+'&body='+encodeURIComponent(b)};
+document.getElementById('ok').onclick=function(){document.getElementById('modal').classList.remove('show');document.getElementById('cf').reset()};
+</script>
+</body>
+</html>
